@@ -20,7 +20,7 @@ public class guess {
                 public void keyTyped(KeyEvent e){
                     zi=c.next().charAt(0);
                     if(zi<=57&&zi>=48)a=zi-48;
-                    dsada1
+                    dsada113
 
         }
         );
