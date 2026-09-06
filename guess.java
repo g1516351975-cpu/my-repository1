@@ -11,21 +11,17 @@ import java.awt.event.KeyEvent;
 public class guess {
     public static void main(String[] args) {
         Scanner c = new Scanner(System.in);
-        char zi;
-        int b;
-        int a;
-        int d;
-        JTextField im=new JTextField();
-        im.addKeyListener(
-                public void keyTyped(KeyEvent e){
-                    zi=c.next().charAt(0);
-                    if(zi<=57&&zi>=48)a=zi-48;
-                    change;aa;
-
+        int hp = 100;
+        int damage = 0;
+        while (true) {
+            damage = c.nextInt();
+            hp = hp - damage;
+            if (hp <= 0) {
+                System.out.println("she is dead");
+                break;
+            }
+            System.out.println(hp);
         }
-        );
-        char operator=c.next().charAt(0);
-        int b = c.nextInt();
-        System.out.println(d);
     }
+
 }
